@@ -59,7 +59,7 @@ export function Hero() {
           <ScrollReveal direction="up" delay={0.3}>
             <p className="text-base sm:text-xl leading-relaxed text-[var(--text)] opacity-90 max-w-[540px] mb-8">
               {siteConfig.tagline.prefix}{" "}
-              <TypingEffect words={siteConfig.typingWords} />
+              <TypingEffect words={siteConfig.typingWords} />{" "}
               <br className="hidden sm:inline" />
               {siteConfig.tagline.suffix}
             </p>
@@ -111,7 +111,7 @@ export function Hero() {
           </ScrollReveal>
 
           <ScrollReveal direction="up" delay={0.5}>
-            <div className="flex gap-10 mt-12 pt-10 border-t border-[var(--border-color)]">
+            <div className="flex flex-wrap gap-6 sm:gap-10 mt-12 pt-10 border-t border-[var(--border-color)]">
               {siteConfig.heroStats.map((stat, i) => (
                 <div key={i}>
                   <div
@@ -163,7 +163,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="absolute -bottom-4 -left-8 min-w-[170px] glass p-3.5 rounded-xl shadow-xl">
+          <div className="absolute -bottom-5 -left-4 min-w-[170px] glass p-3.5 rounded-xl shadow-xl">
             <div className="text-[0.65rem] uppercase tracking-wider text-[var(--muted)] mb-1">
               {siteConfig.codePreview.floatPrimary.label}
             </div>
@@ -175,7 +175,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="absolute top-8 -right-8 min-w-[150px] glass p-3.5 rounded-xl shadow-xl">
+          <div className="absolute -top-6 -right-4 min-w-[150px] glass p-3.5 rounded-xl shadow-xl">
             <div className="text-[0.65rem] uppercase tracking-wider text-[var(--muted)] mb-1">
               {siteConfig.codePreview.floatSecondary.label}
             </div>

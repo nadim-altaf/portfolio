@@ -24,7 +24,7 @@ export function SectionHeader({
         {label}
       </div>
 
-      <h2 className="text-3xl md:text-5xl font-extrabold tracking-[-0.03em] leading-[1.1] text-foreground">
+      <h2 className="text-[1.6rem] sm:text-3xl md:text-5xl font-extrabold tracking-[-0.03em] leading-[1.1] text-foreground break-words">
         {title}
       </h2>
 

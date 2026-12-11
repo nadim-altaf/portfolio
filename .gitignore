@@ -21,6 +21,8 @@ Thumbs.db
 # Testing & reports
 coverage/
 playwright-report/
+test-results/
+screenshots/
 
 # Keys and tokens
 *.pem

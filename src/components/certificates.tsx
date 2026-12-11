@@ -237,7 +237,7 @@ function CompactCertificateCard({ cert }: { cert: Certificate }) {
             </span>
           </div>
 
-          <h4 className="text-base font-bold text-[var(--text)] leading-snug truncate">
+          <h4 className="text-base font-bold text-[var(--text)] leading-snug line-clamp-2 sm:truncate">
             {cert.name}
           </h4>
 
