@@ -69,6 +69,21 @@ export const siteConfig = {
   logoInitials: "NA",
   role: "< Applied AI Engineer />",
   headline: "Aspiring Applied AI Engineer",
+  seo: {
+    roleTitle: "Applied AI Engineer",
+    description:
+      "Portfolio of Nadim Altaf, Aspiring Applied AI Engineer specializing in Generative AI, Large Language Models (LLMs), Agentic AI, and FastAPI backends.",
+    keywords: [
+      "Nadim Altaf",
+      "Applied AI Engineer",
+      "Generative AI",
+      "LLMs",
+      "Agentic AI",
+      "FastAPI",
+      "Machine Learning",
+      "Portfolio",
+    ],
+  },
   statusBadge: "Available for Opportunities",
   tagline: {
     prefix: "Building intelligent applications with",

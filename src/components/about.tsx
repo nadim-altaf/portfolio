@@ -35,7 +35,7 @@ export function About() {
                     alt={`Portrait of ${siteConfig.name}`}
                     width={176}
                     height={176}
-                    priority
+                    sizes="(max-width: 640px) 160px, 176px"
                     className="w-full h-full object-cover rounded-xl"
                   />
                 </div>
