@@ -80,7 +80,9 @@ export function Projects() {
                   >
                     {isActive && (
                       <motion.div
-                        layoutId={shouldReduceMotion ? undefined : "activeProjectFilter"}
+                        layoutId={
+                          shouldReduceMotion ? undefined : "activeProjectFilter"
+                        }
                         className="absolute inset-0 bg-[#00d4ff] rounded-xl -z-10 shadow-[0_0_15px_rgba(0,212,255,0.4)]"
                         transition={
                           shouldReduceMotion
@@ -109,11 +111,7 @@ export function Projects() {
             const hasDemo = Boolean(project.demoUrl && project.demoUrl !== "#");
 
             return (
-              <ScrollReveal
-                key={project.id}
-                direction="up"
-                delay={0.1 * index}
-              >
+              <ScrollReveal key={project.id} direction="up" delay={0.1 * index}>
                 <GlassCard
                   role="button"
                   tabIndex={0}
@@ -310,28 +308,30 @@ export function Projects() {
 
               {(selectedProject.repoUrl || selectedProject.demoUrl) && (
                 <div className="flex flex-wrap gap-3 pt-3 border-t border-[var(--border-color)]">
-                  {selectedProject.repoUrl && selectedProject.repoUrl !== "#" && (
-                    <a
-                      href={selectedProject.repoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-2 bg-[var(--surface3)] text-[var(--text)] border border-[var(--border-color)] hover:border-[#00d4ff] hover:text-[#00d4ff] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff]"
-                    >
-                      <GithubIcon className="w-4 h-4" />
-                      View Code
-                    </a>
-                  )}
-                  {selectedProject.demoUrl && selectedProject.demoUrl !== "#" && (
-                    <a
-                      href={selectedProject.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-2 bg-[#00d4ff] text-[#080b10] hover:shadow-[0_0_20px_rgba(0,212,255,0.4)] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff]"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                      Open Live Demo
-                    </a>
-                  )}
+                  {selectedProject.repoUrl &&
+                    selectedProject.repoUrl !== "#" && (
+                      <a
+                        href={selectedProject.repoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-2 bg-[var(--surface3)] text-[var(--text)] border border-[var(--border-color)] hover:border-[#00d4ff] hover:text-[#00d4ff] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff]"
+                      >
+                        <GithubIcon className="w-4 h-4" />
+                        View Code
+                      </a>
+                    )}
+                  {selectedProject.demoUrl &&
+                    selectedProject.demoUrl !== "#" && (
+                      <a
+                        href={selectedProject.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-2 bg-[#00d4ff] text-[#080b10] hover:shadow-[0_0_20px_rgba(0,212,255,0.4)] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff]"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                        Open Live Demo
+                      </a>
+                    )}
                 </div>
               )}
             </>

@@ -21,7 +21,9 @@ export function About() {
               title={
                 <>
                   {about.headingMain}{" "}
-                  <span className="font-serif italic">{about.headingAccent}</span>{" "}
+                  <span className="font-serif italic">
+                    {about.headingAccent}
+                  </span>{" "}
                   {about.headingEnd}
                 </>
               }
@@ -67,7 +69,11 @@ export function About() {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal direction="right" className="lg:col-span-5 space-y-5" id="focus">
+          <ScrollReveal
+            direction="right"
+            className="lg:col-span-5 space-y-5"
+            id="focus"
+          >
             <GlassCard className="p-7">
               <div className="flex items-center justify-between mb-4">
                 <h4 className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--cyan)]">
@@ -79,7 +85,8 @@ export function About() {
                 </span>
               </div>
               <p className="text-xs text-[var(--muted)] mb-5">
-                Focus areas actively being explored and engineered toward (demonstrated once projects ship).
+                Focus areas actively being explored and engineered toward
+                (demonstrated once projects ship).
               </p>
               <div className="space-y-3">
                 {siteConfig.currentlyFocusedOn.map((topic) => (
@@ -100,7 +107,10 @@ export function About() {
 
             <div className="grid grid-cols-2 gap-3.5">
               {about.highlights.map((item, index) => (
-                <GlassCard key={index} className="p-4 text-center flex flex-col items-center">
+                <GlassCard
+                  key={index}
+                  className="p-4 text-center flex flex-col items-center"
+                >
                   <div className="w-8 h-8 rounded-lg bg-[rgba(0,212,255,0.1)] text-[var(--cyan)] flex items-center justify-center mb-2">
                     <AppIcon name={item.icon} className="w-4 h-4" />
                   </div>

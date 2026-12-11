@@ -119,12 +119,12 @@ export const siteConfig = {
       { num: 2, content: "from pydantic import BaseModel" },
       { num: 3, content: "" },
       { num: 4, content: "# Applied AI decision service" },
-      { num: 5, content: "app = FastAPI(title=\"AI Service\")" },
+      { num: 5, content: 'app = FastAPI(title="AI Service")' },
       { num: 6, content: "" },
-      { num: 7, content: "@app.post(\"/analyze\")" },
+      { num: 7, content: '@app.post("/analyze")' },
       { num: 8, content: "async def analyze(data: Assessment):" },
       { num: 9, content: "    result = await pipeline.evaluate(data)" },
-      { num: 10, content: "    return {\"status\": \"ok\", \"insights\": result}" },
+      { num: 10, content: '    return {"status": "ok", "insights": result}' },
     ],
     floatPrimary: {
       label: "Architecture",
@@ -155,7 +155,11 @@ export const siteConfig = {
         "Become an accomplished AI Engineer and help build reliable, scalable, and impactful AI-powered products.",
     },
     highlights: [
-      { icon: "graduation-cap", title: "B.Tech CSE", subtitle: "Central Univ. of Kashmir" },
+      {
+        icon: "graduation-cap",
+        title: "B.Tech CSE",
+        subtitle: "Central Univ. of Kashmir",
+      },
       { icon: "zap", title: "Target Role", subtitle: "Applied AI Engineer" },
       { icon: "map-pin", title: "Location", subtitle: "Srinagar, J&K, India" },
       { icon: "wrench", title: "Tech Stack", subtitle: "Python, FastAPI, ML" },

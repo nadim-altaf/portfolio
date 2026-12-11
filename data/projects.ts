@@ -26,7 +26,14 @@ export const projectsData: Project[] = [
       "Helping analyse student wellbeing from structured assessments and lifestyle-related information.",
     description:
       "Building an AI-powered decision-support platform with a FastAPI backend, a machine learning analysis layer, a SQLite database, and an Android app, designed around privacy and user consent.",
-    tech: ["Python", "FastAPI", "Machine Learning", "SQLite", "REST APIs", "Android"],
+    tech: [
+      "Python",
+      "FastAPI",
+      "Machine Learning",
+      "SQLite",
+      "REST APIs",
+      "Android",
+    ],
     icon: "brain",
     bgGradient: "linear-gradient(135deg, #0a1628, #1a3a5c)",
     repoUrl: "https://github.com/nadim-altaf/mindful-ai",

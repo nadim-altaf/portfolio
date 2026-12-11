@@ -2,7 +2,14 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink, FileText, Award, ChevronDown, ChevronUp, CheckCircle2 } from "lucide-react";
+import {
+  ExternalLink,
+  FileText,
+  Award,
+  ChevronDown,
+  ChevronUp,
+  CheckCircle2,
+} from "lucide-react";
 import { GlassCard } from "./glass-card";
 import { SectionHeader } from "./section-header";
 import { ScrollReveal } from "./scroll-reveal";
@@ -13,7 +20,10 @@ export function Certificates() {
   const [showAll, setShowAll] = useState(false);
 
   // Extract unique issuers automatically
-  const issuers = ["All", ...Array.from(new Set(certificatesData.map((c) => c.issuer)))];
+  const issuers = [
+    "All",
+    ...Array.from(new Set(certificatesData.map((c) => c.issuer))),
+  ];
 
   const filtered = certificatesData.filter(
     (cert) => selectedIssuer === "All" || cert.issuer === selectedIssuer
@@ -64,7 +74,11 @@ export function Certificates() {
                       <motion.div
                         layoutId="activeIssuerPill"
                         className="absolute inset-0 bg-[#00d4ff] rounded-xl -z-0"
-                        transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                        transition={{
+                          type: "spring",
+                          stiffness: 350,
+                          damping: 30,
+                        }}
                       />
                     )}
                     <span className="relative z-10">{issuer}</span>
@@ -105,7 +119,9 @@ export function Certificates() {
               onClick={() => setShowAll((prev) => !prev)}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs font-bold uppercase tracking-wider text-[var(--text)] bg-[var(--surface2)] border border-[var(--border-color)] hover:border-[#00d4ff] hover:text-[#00d4ff] transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff]"
             >
-              <span>{showAll ? "Show Less" : `Show All (${sortedCerts.length})`}</span>
+              <span>
+                {showAll ? "Show Less" : `Show All (${sortedCerts.length})`}
+              </span>
               {showAll ? (
                 <ChevronUp className="w-4 h-4" />
               ) : (

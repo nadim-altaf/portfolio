@@ -9,7 +9,9 @@ import { siteConfig } from "@/data/site";
 export function Hero() {
   const [firstName, ...restName] = siteConfig.name.split(" ");
   const lastName = restName.join(" ");
-  const hasResume = Boolean(siteConfig.resumeUrl && siteConfig.resumeUrl !== "#");
+  const hasResume = Boolean(
+    siteConfig.resumeUrl && siteConfig.resumeUrl !== "#"
+  );
 
   return (
     <section
@@ -117,8 +119,8 @@ export function Hero() {
                       stat.color === "cyan"
                         ? "grad-cyan"
                         : stat.color === "gold"
-                        ? "grad-gold"
-                        : "text-[var(--text)]"
+                          ? "grad-gold"
+                          : "text-[var(--text)]"
                     }`}
                   >
                     {stat.value}

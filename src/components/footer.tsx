@@ -4,8 +4,8 @@ import { siteConfig } from "@/data/site";
 export function Footer() {
   const { footer } = siteConfig;
 
-  const validSocials = footer.socials.filter(
-    (item) => Boolean(item.url && item.url !== "#")
+  const validSocials = footer.socials.filter((item) =>
+    Boolean(item.url && item.url !== "#")
   );
 
   return (
@@ -22,7 +22,9 @@ export function Footer() {
               aria-label={`${social.name} Profile`}
             >
               {social.name === "GitHub" && <GithubIcon className="w-4 h-4" />}
-              {social.name === "LinkedIn" && <LinkedinIcon className="w-4 h-4" />}
+              {social.name === "LinkedIn" && (
+                <LinkedinIcon className="w-4 h-4" />
+              )}
               {social.name === "Kaggle" && <KaggleIcon className="w-4 h-4" />}
               {social.name === "Twitter" && <TwitterIcon className="w-4 h-4" />}
             </a>

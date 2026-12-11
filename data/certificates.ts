@@ -21,7 +21,8 @@ export const certificatesData: Certificate[] = [
     verifyUrl: "https://coursera.org/verify/professional-cert/KV2QW2WF13UG",
     file: "/certificates/ibm-data-analyst.pdf",
     featured: true,
-    scope: "11-course specialization covering Excel, SQL, Python, data visualization, Cognos Analytics, and a capstone project.",
+    scope:
+      "11-course specialization covering Excel, SQL, Python, data visualization, Cognos Analytics, and a capstone project.",
     note: "Online non-credit Professional Certificate authorized by IBM and offered through Coursera.",
   },
   {
@@ -140,7 +141,8 @@ export const certificatesData: Certificate[] = [
     issuer: "NPTEL",
     issued: "Oct 2026",
     skills: ["Privacy Protection", "Security Analysis", "Social Networks"],
-    verifyUrl: "https://nptel.ac.in/noc/Ecertificate/?q=NPTEL26CS141S1065500097",
+    verifyUrl:
+      "https://nptel.ac.in/noc/Ecertificate/?q=NPTEL26CS141S1065500097",
     file: "/certificates/nptel-privacy-security.pdf",
     featured: false,
     note: "12-week NPTEL Online Certification (funded by MoE, Govt. of India) with IIIT Hyderabad.",

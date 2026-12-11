@@ -4,7 +4,15 @@ import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
-import { Mail, ArrowRight, Send, Download, Loader2, AlertCircle, CheckCircle2 } from "lucide-react";
+import {
+  Mail,
+  ArrowRight,
+  Send,
+  Download,
+  Loader2,
+  AlertCircle,
+  CheckCircle2,
+} from "lucide-react";
 import { GithubIcon, LinkedinIcon, KaggleIcon } from "./icons";
 import { GlassCard } from "./glass-card";
 import { SectionHeader } from "./section-header";
@@ -117,7 +125,9 @@ export function Contact() {
   const hasKaggle = Boolean(
     contact.info.kaggle.url && contact.info.kaggle.url !== "#"
   );
-  const hasResume = Boolean(siteConfig.resumeUrl && siteConfig.resumeUrl !== "#");
+  const hasResume = Boolean(
+    siteConfig.resumeUrl && siteConfig.resumeUrl !== "#"
+  );
 
   return (
     <section id="contact" className="py-28 relative">
@@ -259,9 +269,17 @@ export function Contact() {
 
           <ScrollReveal direction="right">
             <GlassCard className="p-5 sm:p-8">
-              <form onSubmit={handleSubmit(onSubmit)} noValidate className="flex flex-col gap-4">
+              <form
+                onSubmit={handleSubmit(onSubmit)}
+                noValidate
+                className="flex flex-col gap-4"
+              >
                 {/* Honeypot field for bot suppression */}
-                <div className="hidden" aria-hidden="true" style={{ display: "none" }}>
+                <div
+                  className="hidden"
+                  aria-hidden="true"
+                  style={{ display: "none" }}
+                >
                   <label htmlFor="company-website">Company Website</label>
                   <input
                     id="company-website"
@@ -288,11 +306,17 @@ export function Contact() {
                     aria-describedby={errors.name ? "name-error" : undefined}
                     {...register("name")}
                     className={`px-4 py-3 rounded-xl bg-[var(--surface2)] border text-[var(--text)] text-sm outline-none transition-all focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 ${
-                      errors.name ? "border-[#ff6b6b]" : "border-[var(--border-color)]"
+                      errors.name
+                        ? "border-[#ff6b6b]"
+                        : "border-[var(--border-color)]"
                     }`}
                   />
                   {errors.name && (
-                    <p id="name-error" role="alert" className="text-xs text-[#ff6b6b] mt-0.5 font-medium">
+                    <p
+                      id="name-error"
+                      role="alert"
+                      className="text-xs text-[#ff6b6b] mt-0.5 font-medium"
+                    >
                       {errors.name.message}
                     </p>
                   )}
@@ -314,11 +338,17 @@ export function Contact() {
                     aria-describedby={errors.email ? "email-error" : undefined}
                     {...register("email")}
                     className={`px-4 py-3 rounded-xl bg-[var(--surface2)] border text-[var(--text)] text-sm outline-none transition-all focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 ${
-                      errors.email ? "border-[#ff6b6b]" : "border-[var(--border-color)]"
+                      errors.email
+                        ? "border-[#ff6b6b]"
+                        : "border-[var(--border-color)]"
                     }`}
                   />
                   {errors.email && (
-                    <p id="email-error" role="alert" className="text-xs text-[#ff6b6b] mt-0.5 font-medium">
+                    <p
+                      id="email-error"
+                      role="alert"
+                      className="text-xs text-[#ff6b6b] mt-0.5 font-medium"
+                    >
                       {errors.email.message}
                     </p>
                   )}
@@ -336,14 +366,22 @@ export function Contact() {
                     type="text"
                     placeholder="Opportunity or collaboration inquiry..."
                     aria-invalid={Boolean(errors.subject)}
-                    aria-describedby={errors.subject ? "subject-error" : undefined}
+                    aria-describedby={
+                      errors.subject ? "subject-error" : undefined
+                    }
                     {...register("subject")}
                     className={`px-4 py-3 rounded-xl bg-[var(--surface2)] border text-[var(--text)] text-sm outline-none transition-all focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 ${
-                      errors.subject ? "border-[#ff6b6b]" : "border-[var(--border-color)]"
+                      errors.subject
+                        ? "border-[#ff6b6b]"
+                        : "border-[var(--border-color)]"
                     }`}
                   />
                   {errors.subject && (
-                    <p id="subject-error" role="alert" className="text-xs text-[#ff6b6b] mt-0.5 font-medium">
+                    <p
+                      id="subject-error"
+                      role="alert"
+                      className="text-xs text-[#ff6b6b] mt-0.5 font-medium"
+                    >
                       {errors.subject.message}
                     </p>
                   )}
@@ -361,14 +399,22 @@ export function Contact() {
                     rows={5}
                     placeholder="Tell me about the opportunity or project..."
                     aria-invalid={Boolean(errors.message)}
-                    aria-describedby={errors.message ? "message-error" : undefined}
+                    aria-describedby={
+                      errors.message ? "message-error" : undefined
+                    }
                     {...register("message")}
                     className={`px-4 py-3 rounded-xl bg-[var(--surface2)] border text-[var(--text)] text-sm outline-none resize-y transition-all focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 ${
-                      errors.message ? "border-[#ff6b6b]" : "border-[var(--border-color)]"
+                      errors.message
+                        ? "border-[#ff6b6b]"
+                        : "border-[var(--border-color)]"
                     }`}
                   />
                   {errors.message && (
-                    <p id="message-error" role="alert" className="text-xs text-[#ff6b6b] mt-0.5 font-medium">
+                    <p
+                      id="message-error"
+                      role="alert"
+                      className="text-xs text-[#ff6b6b] mt-0.5 font-medium"
+                    >
                       {errors.message.message}
                     </p>
                   )}
@@ -401,8 +447,8 @@ export function Contact() {
                         status.type === "success"
                           ? "bg-[rgba(0,212,255,0.1)] text-[#00d4ff] border-[rgba(0,212,255,0.3)]"
                           : status.type === "warning"
-                          ? "bg-[rgba(240,180,41,0.1)] text-[#f0b429] border-[rgba(240,180,41,0.3)]"
-                          : "bg-[rgba(255,107,107,0.1)] text-[#ff6b6b] border-[rgba(255,107,107,0.3)]"
+                            ? "bg-[rgba(240,180,41,0.1)] text-[#f0b429] border-[rgba(240,180,41,0.3)]"
+                            : "bg-[rgba(255,107,107,0.1)] text-[#ff6b6b] border-[rgba(255,107,107,0.3)]"
                       }`}
                     >
                       {status.type === "success" ? (

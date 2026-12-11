@@ -14,9 +14,7 @@ export function SectionHeader({
   className = "",
 }: SectionHeaderProps) {
   return (
-    <div
-      className={`${centered ? "text-center" : ""} ${className}`}
-    >
+    <div className={`${centered ? "text-center" : ""} ${className}`}>
       <div
         className={`inline-flex items-center gap-2 text-[0.72rem] font-bold tracking-[0.18em] uppercase text-[var(--cyan)] mb-4 ${
           centered ? "justify-center" : ""

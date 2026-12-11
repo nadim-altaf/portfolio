@@ -61,7 +61,9 @@ export function Navbar() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [mobileMenuOpen]);
 
-  const hasResume = Boolean(siteConfig.resumeUrl && siteConfig.resumeUrl !== "#");
+  const hasResume = Boolean(
+    siteConfig.resumeUrl && siteConfig.resumeUrl !== "#"
+  );
 
   return (
     <nav
@@ -79,7 +81,9 @@ export function Navbar() {
           className="text-lg font-extrabold tracking-[-0.02em] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff] rounded-xs"
         >
           <span className="grad-cyan">{siteConfig.logoInitials}</span>
-          <span className="opacity-30 ml-1" aria-hidden="true">/</span>
+          <span className="opacity-30 ml-1" aria-hidden="true">
+            /
+          </span>
         </Link>
 
         <ul className="hidden md:flex items-center gap-8 list-none">
@@ -137,11 +141,17 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             className="md:hidden p-2 text-[var(--text)] rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00d4ff] cursor-pointer"
-            aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-label={
+              mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"
+            }
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-nav-menu"
           >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {mobileMenuOpen ? (
+              <X className="w-6 h-6" />
+            ) : (
+              <Menu className="w-6 h-6" />
+            )}
           </button>
         </div>
       </div>

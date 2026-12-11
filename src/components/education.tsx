@@ -13,8 +13,10 @@ export function Education() {
   const badgeColorClasses = {
     gold: "bg-[rgba(240,180,41,0.1)] text-[var(--gold)] border-[rgba(240,180,41,0.3)]",
     cyan: "bg-[rgba(0,212,255,0.1)] text-[var(--cyan)] border-[rgba(0,212,255,0.3)]",
-    green: "bg-[rgba(40,200,64,0.1)] text-[#1a7f37] dark:text-[#28c840] border-[rgba(40,200,64,0.3)]",
-    purple: "bg-[rgba(138,43,226,0.1)] text-[#6d28d9] dark:text-[#a78bfa] border-[rgba(138,43,226,0.3)]",
+    green:
+      "bg-[rgba(40,200,64,0.1)] text-[#1a7f37] dark:text-[#28c840] border-[rgba(40,200,64,0.3)]",
+    purple:
+      "bg-[rgba(138,43,226,0.1)] text-[#6d28d9] dark:text-[#a78bfa] border-[rgba(138,43,226,0.3)]",
   };
 
   return (

@@ -1,0 +1,11 @@
+.next/
+out/
+build/
+node_modules/
+legacy/
+screenshots/
+playwright-report/
+test-results/
+public/
+package-lock.json
+CONTENT.md

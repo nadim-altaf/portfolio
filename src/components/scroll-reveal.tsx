@@ -23,7 +23,11 @@ export function ScrollReveal({
   const shouldReduceMotion = useReducedMotion();
 
   if (shouldReduceMotion || direction === "none") {
-    return <div id={id} className={className}>{children}</div>;
+    return (
+      <div id={id} className={className}>
+        {children}
+      </div>
+    );
   }
 
   const offset = 28;
