@@ -42,28 +42,22 @@ export function Hero() {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal direction="up" delay={0.1}>
-            <h1 className="font-serif text-5xl sm:text-7xl lg:text-[5.5rem] font-bold tracking-tight leading-[0.95] mb-5 text-[var(--text)]">
-              {firstName}
-              <br />
-              <span className="grad-cyan">{lastName}</span>
-            </h1>
-          </ScrollReveal>
+          <h1 className="font-serif text-5xl sm:text-7xl lg:text-[5.5rem] font-bold tracking-tight leading-[0.95] mb-5 text-[var(--text)]">
+            {firstName}
+            <br />
+            <span className="grad-cyan">{lastName}</span>
+          </h1>
 
-          <ScrollReveal direction="up" delay={0.2}>
-            <p className="font-mono text-sm sm:text-base text-[var(--muted)] font-medium mb-3">
-              {siteConfig.role}
-            </p>
-          </ScrollReveal>
+          <p className="font-mono text-sm sm:text-base text-[var(--muted)] font-medium mb-3">
+            {siteConfig.role}
+          </p>
 
-          <ScrollReveal direction="up" delay={0.3}>
-            <p className="text-base sm:text-xl leading-relaxed text-[var(--text)] opacity-90 max-w-[540px] mb-8">
-              {siteConfig.tagline.prefix}{" "}
-              <TypingEffect words={siteConfig.typingWords} />{" "}
-              <br className="hidden sm:inline" />
-              {siteConfig.tagline.suffix}
-            </p>
-          </ScrollReveal>
+          <p className="text-base sm:text-xl leading-relaxed text-[var(--text)] opacity-90 max-w-[540px] mb-8">
+            {siteConfig.tagline.prefix}{" "}
+            <TypingEffect words={siteConfig.typingWords} />{" "}
+            <br className="hidden sm:inline" />
+            {siteConfig.tagline.suffix}
+          </p>
 
           <ScrollReveal direction="up" delay={0.4}>
             <div className="flex flex-wrap items-center gap-3">
